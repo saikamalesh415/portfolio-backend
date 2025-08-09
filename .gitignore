@@ -1,0 +1,14 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Env files (do NOT commit)
+.env
+.env.*.local
+
+# Misc
+.DS_Store
+dist/
+build/
+.vscode/
